@@ -6,15 +6,25 @@ A comprehensive deep learning system for automated detection and severity classi
 
 This project combines **object detection** (YOLO) for locating damage regions with **severity classification** (EfficientNet) to assess the extent of structural damage in ground-level building images. The system handles significant class imbalance across 7 damage categories and provides real-world deployment capabilities.
 
-## Dataset
+## Dataset & Model Weights
 
+### Dataset
 **5,424 ground-level images** with multi-task annotations:
 - **2,736 damage images** across 7 damage categories
 - **2,688 no-damage reference images**
 - **6,929 YOLO-format annotations** with bounding boxes
 - **Severity labels** for each damage region
 
-**Download**: (https://www.kaggle.com/datasets/muhammadzamanzahid/images-of-structures-for-damage-assessment)
+📥 **Download Dataset**: [Kaggle - Images of Structures for Damage Assessment](https://www.kaggle.com/datasets/muhammadzamanzahid/images-of-structures-for-damage-assessment)
+
+### Pre-trained Weights
+Download the model checkpoints from Google Drive and place them in the respective folders:
+
+| Model | Contents | Link |
+|-------|----------|------|
+| **EfficientNet Checkpoints** | Best `.keras` + epoch checkpoints | [Download](https://drive.google.com/drive/folders/17lui74a27-qmTwMwSSKGLMqjwwyCJcRF?usp=drive_link) |
+| **YOLO Checkpoints** | Training checkpoints (all epochs) | [Download](https://drive.google.com/drive/folders/1GE0-jH-72Wn8W1yydRQExZwB9TsG6wJX?usp=drive_link) |
+| **YOLO Final Model** | Best weights + deployment files | [Download](https://drive.google.com/drive/folders/1zUHq56QSWgFyZNzJpxth6Pdves_OTcDm?usp=drive_link) |
 
 ### Damage Categories
 1. **Cracks** (3,468 annotations) - 50.2%
